@@ -96,7 +96,7 @@
                 <div class="container d-flex align-items-center">
                     <div class="banner-layer appear-animate" data-animation-name="fadeInUpShorter">
                         <h2 class="text-transform-none mb-3">Welcome E-Booking Enviro</h2>
-                        <h4 class="text-transform-none m-b-3">Pesan Ruang Olahraga Ideal untuk Acara Anda Hari Ini!</h4>
+                        <h4 class="text-transform-none m-b-3">Pesan Ruangan Olahraga yang Ideal untuk Acara Anda Hari Ini!</h4>
                         <a href="{{ url('sport-center') }}" class="btn btn-primary btn-lg">Booking Now</a>
                     </div>
                     <!-- End .banner-layer -->
